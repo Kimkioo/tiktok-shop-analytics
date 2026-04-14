@@ -1,0 +1,6 @@
+.env
+tiktok_shop.db
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
